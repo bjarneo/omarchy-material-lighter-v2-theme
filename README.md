@@ -2,9 +2,7 @@
 
 This light theme pairs the Material Lighter palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Polymer, South Beach, Oculus, Lane One](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Polymer, South Beach, Oculus, Lane One](screenshots/gallery.webp)
 
 ## Install
 
